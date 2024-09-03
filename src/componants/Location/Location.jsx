@@ -1,6 +1,8 @@
 import React, { useContext , useEffect } from 'react';
 import { langContext } from '../../componants/Context/store';
 import author from '../../images/Home/Ellipse 7.png';
+import author1 from '../../images/Home//testimonial-1.jpg';
+import author2 from '../../images/Home//testimonial-2.jpg';
 import OwlCarousel from 'react-owl-carousel';
 import 'owl.carousel/dist/assets/owl.carousel.css';
 import 'owl.carousel/dist/assets/owl.theme.default.css';
@@ -37,19 +39,19 @@ export default function Location() {
             id: 2,
             name: 'Beshoy Nady',
             comment: 'قيمة ممتازه مقابل سعر قليل مواعيد التسليم مظبوطه الناس كلهم هناك ذوق جدا',
-            img: author
+            img: author1
         },
         {
             id: 3,
             name: 'Mariam Farag',
             comment: 'تجربة رائعة والمنتجات جودتها كويسة جدا والتعامل في منهي الإحترام والتصاميم مودرن ومميزه.. أكيد هكرر التجربة ',
-            img: author
+            img: author2
         },
         {
             id: 4,
             name: 'Shaymaa Fouad',
             comment: 'الفرش أكتر من رائع وناس محترمة جدا وذوق في التعامل والتسليم في الميعاد.. أشكركم جدا',
-            img: author
+            img: author2
         },
         {
             id: 5,
@@ -61,7 +63,7 @@ export default function Location() {
             id: 6,
             name: 'Peter Romis',
             comment: 'اشتريت فرش بيتي كله وكانوا في قمة الرقي والتعامل .. شكرا لكم',
-            img: author
+            img: author1
         },
     ]
 
@@ -75,7 +77,7 @@ export default function Location() {
                             <p className='mb-4 text-center' style={{fontWeight: '600'}}>{comment}</p>
                             <div className="author d-flex align-items-center">
                                 <img src={img} alt="author" className={isEng ? 'me-3' : 'ms-3'} />
-                                <h6 className='mb-0 main-color fw-bold' style={{fontWeight: '600'}}>{name}</h6>
+                                <h6 className='mb-0 text-black fw-bold' style={{fontWeight: '600'}}>{name}</h6>
                             </div>
                         </div>
                     ))}
