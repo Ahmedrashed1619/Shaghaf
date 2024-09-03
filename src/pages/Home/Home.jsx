@@ -15,7 +15,7 @@ import imgTop10 from '../../images/Home/img5.png';
 import imgTop11 from '../../images/Home/img6.png';
 import imgTop12 from '../../images/Home/img7.png';
 import imgAboutHome from '../../images/Home/img5.png';
-import imgAboutHomer from '../../images/Home/About us (1).png';
+// import imgAboutHomer from '../../images/Home/About us (1).png';
 import { BsArrowRight , BsArrowLeft } from 'react-icons/bs';
 import WOW from 'wowjs';
 import $ from 'jquery';
@@ -188,7 +188,7 @@ export default function Home() {
               <div className="row gx-0 gx-lg-4 gy-4 gy-lg-0 d-flex justify-content-center align-items-center">
                   <div className="col-lg-6 col-11">
                     <div className="cont-img wow fadeInRight" data-wow-duration="1.5s">
-                      <img src={isEng ? imgAboutHome : imgAboutHomer} alt="co-workers" />
+                      <img src={isEng ? imgAboutHome : imgAboutHome} alt="co-workers" />
                     </div>
                   </div>
                   <div className="col-lg-6 col-11">
