@@ -426,32 +426,12 @@ footer .social-media a:hover {
     font-weight: 800;
   }
   .footer .copyright .social-media {
-    display: flex;
-    align-items: center;
     justify-content: flex-end;
-    gap: 1rem;
   }
   @media (width < 768px) {
     .footer .copyright .social-media {
       justify-content: center;
     }
-  }
-  .footer .copyright .social-media a {
-    width: 35px;
-    height: 35px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 50%;
-    font-size: 20px;
-    background-color: #FFFFFF;
-    opacity: 0.5;
-    transition: all 0.5s;
-  }
-  .footer .copyright .social-media a:hover {
-    color: #FFFFFF;
-    opacity: 1;
-    /* margin-top: -1rem; */
   }
   
   @media screen and (max-width: 570px) {
