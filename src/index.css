@@ -451,7 +451,7 @@ footer .social-media a:hover {
   .footer .copyright .social-media a:hover {
     color: #FFFFFF;
     opacity: 1;
-    margin-top: -1rem;
+    /* margin-top: -1rem; */
   }
   
   @media screen and (max-width: 570px) {

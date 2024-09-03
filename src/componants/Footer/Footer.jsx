@@ -121,10 +121,10 @@ export default function Footer() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div style={{width: '100%' , height: '1px' , backgroundColor: 'rgba(238, 238, 238, 0.75)' , marginBlock: '1rem'}}></div>
 
-                    <div class="copyright row d-flex justify-content-center align-items-center gx-md-4 gx-0 gy-3 gy-md-4 mx-0">
+                    <div class="copyright row d-flex justify-content-center align-items-center gx-md-4 gx-0 gy-3 gy-md-4">
                         <div class="col-lg-8 col-md-7">
                             <h6 class='mb-md-0 mb-2'>
                                 Copyright © 2024 <span>Shaghaf</span> All rights reserved.
