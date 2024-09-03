@@ -56,7 +56,7 @@ export default function Footer() {
                 <span id="btnTopFooter" onClick={scrollTop} className={`position-absolute top-0 end-0 translate-middle main-color`} style={{cursor : 'pointer'}}>
                     <i className="fa-solid fa-chevron-up fs-3 p-3 bg-white rounded-circle shadow-lg"></i>
                 </span>
-                <div className="container-fluid container-xl">
+                <div className="container">
                     <div className="row justify-content-lg-start justify-content-center gy-5 gx-lg-3 gx-0">
 
                         <div className="col-lg-5 col-11">
@@ -65,15 +65,6 @@ export default function Footer() {
                                     <img src={imgFooter} className='mb-3' style={{width : '50%'}} alt="logo" />
                                 </div>
                                 <p style={{width: '90%'}}>Passion for Creativity Carpentry Workshop is a workshop specialized in high-quality and creative woodwork.</p>
-                                {/* <h5 className='my-4'>{isEng ? 'Follow Us' : 'تابعنـا'}</h5>
-                                <div class="social-media">
-                                    <a href='https://instagram.com/shaghaf_al_ibdaa' target='_blank' rel='noopener noreferrer'>
-                                        <i class="fa-brands fa-instagram"></i>
-                                    </a>
-                                    <a href="https://wa.me/0586873870" target='_blank' rel='noopener noreferrer'>
-                                        <i class="fa-brands fa-whatsapp"></i>
-                                    </a>
-                                </div> */}
                             </div>
                         </div>
 
@@ -116,10 +107,10 @@ export default function Footer() {
                                                 <span className={`${isEng ? 'me-3' : 'ms-3'}`}><i className="fa-solid fa-phone"></i></span>
                                                 <a rel='noopener noreferrer' target="_blank" className='mb-1' href="tel:0586873870">{isEng ? ' 0586873870' : '4403 002 92 966+ '}</a>
                                             </div>
-                                            <div className="phone d-flex justify-content-start align-items-center mb-2">
+                                            {/* <div className="phone d-flex justify-content-start align-items-center mb-2">
                                                 <span className={`${isEng ? 'me-3' : 'ms-3'}`}><i class="fa-brands fa-instagram"></i></span>
                                                 <a rel='noopener noreferrer' target="_blank" className='mb-1' href="https://instagram.com/shaghaf_al_ibdaa">{isEng ? ' shaghaf_al_ibdaa' : '4403 002 92 966+ '}</a>
-                                            </div>
+                                            </div> */}
                                             {/* <div className="d-flex justify-content-start align-items-center">
                                                 <span className={`${isEng ? 'me-3' : 'ms-3'}`}><i className="fa-solid fa-envelope"></i></span>
                                                 <a rel='noopener noreferrer' target="_blank" className='mb-1' href="mailto: info@zarisolution.com">info@zarisolution.com</a>
@@ -130,11 +121,28 @@ export default function Footer() {
                             </div>
                         </div>
                     </div>
+                    <div style={{width: '100%' , height: '1px' , backgroundColor: 'rgba(238, 238, 238, 0.75)' , marginBlock: '1rem'}}></div>
+
+                    <div class="copyright row d-flex justify-content-center align-items-center gx-md-4 gx-0 gy-3 gy-md-4 mx-0">
+                        <div class="col-lg-8 col-md-7">
+                            <h6 class='mb-md-0 mb-2'>
+                                Copyright © 2024 <span>Shaghaf</span> All rights reserved.
+                            </h6>
+                        </div>
+                        <div class="col-lg-4 col-md-5">
+                            <div class="social-media">
+                                <a href='https://instagram.com/shaghaf_al_ibdaa' target='_blank' rel='noopener noreferrer'>
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                                <a href="https://wa.me/0586873870" target='_blank' rel='noopener noreferrer'>
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
-                <div style={{width: '100%' , height: '1px' , backgroundColor: 'rgba(238, 238, 238, 0.75)' , marginBlock: '1rem'}}></div>
-
-                <h6 className='text-center mb-0' style={{color: 'rgba(238, 238, 238, 0.75)'}}>Copyright © 2024 <span className='main-color'>Shaghaf</span>. All rights reserved.</h6>
+                {/* <h6 className='text-center mb-0' style={{color: 'rgba(238, 238, 238, 0.75)'}}>Copyright © 2024 <span className='main-color'>Shaghaf</span>. All rights reserved.</h6> */}
             </footer>
         </>
     )
