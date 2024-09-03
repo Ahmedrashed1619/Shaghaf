@@ -121,6 +121,7 @@ export default function Footer() {
                             </div>
                         </div>
                     </div>
+                    
                     <div style={{width: '100%' , height: '1px' , backgroundColor: 'rgba(238, 238, 238, 0.75)' , marginBlock: '1rem'}}></div>
 
                     <div class="copyright row d-flex justify-content-center align-items-center gx-md-4 gx-0 gy-3 gy-md-4 mx-0">
@@ -141,8 +142,6 @@ export default function Footer() {
                         </div>
                     </div>
                 </div>
-
-                {/* <h6 className='text-center mb-0' style={{color: 'rgba(238, 238, 238, 0.75)'}}>Copyright © 2024 <span className='main-color'>Shaghaf</span>. All rights reserved.</h6> */}
             </footer>
         </>
     )
