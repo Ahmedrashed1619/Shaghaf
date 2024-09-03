@@ -620,6 +620,34 @@ footer .social-media a:hover {
     background-size: cover;
   }
 
+  .img-location .owl-carousel .owl-stage-outer {
+    border-radius: 1rem !important;
+  }
+  
+  .img-location .owl-carousel .owl-dots {
+    margin-top: 1rem;
+    text-align: center;
+  }
+
+  .img-location .owl-carousel .owl-dots .owl-dot {
+    width: 0.75rem;
+    height: 0.75rem;
+    background-color: var(--mainColor);
+    margin-inline: 0.5rem;
+    border-radius: 50%;
+    opacity: 0.5;
+  }
+
+  .img-location .owl-carousel .owl-dots .owl-dot.active {
+    opacity: 1;
+  }
+
+  .img-location img {
+    width: 40px !important;
+    height: 40px !important;
+    border-radius: 50%;
+  }
+
 
   /* About page */
 
