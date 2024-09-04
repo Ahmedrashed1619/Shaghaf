@@ -73,7 +73,7 @@ export default function Location() {
             <div className="col-lg-6 col-md-8 col-10">
                 <OwlCarousel {...options} className='wow fadeIn' data-wow-duration="1.5s" data-wow-delay="0.5s">
                     {items.map(({id, name, comment, img}) => (
-                        <div key={id} className="slide shadow rounded-4 p-5 bg-white d-flex justify-content-center flex-column">
+                        <div key={id} className="slide rounded-4 p-5 bg-white d-flex justify-content-center flex-column">
                             <p className='mb-4 text-center' style={{fontWeight: '600'}}>{comment}</p>
                             <div className="author d-flex align-items-center">
                                 <img src={img} alt="author" className={isEng ? 'me-3' : 'ms-3'} />

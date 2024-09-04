@@ -572,15 +572,31 @@ footer .social-media a:hover {
     margin-inline-start: 0.75rem !important;
   }
 
+  /* gallery */
+  .port-item {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .port-item img {
+    transition: all 0.5s;
+  }
+  
+  .port-item:hover img {
+    transform: scale(1.1);
+  }
 
   /* testimonials */
-
   .img-location {
     height: 60vh;
     background-image: url(../src/images/Home/OJO4YQ0\ 1.png);
     background-repeat: no-repeat;
     background-position: center center;
     background-size: cover;
+  }
+
+  .img-location .owl-carousel .slide {
+    box-shadow: var(--secondBoxShadow);
   }
 
   .img-location .owl-carousel .owl-stage-outer {
