@@ -636,7 +636,7 @@ footer .social-media a:hover {
 
   .top-wave {
     height: 60vh;
-    background-image: url(../src/images/About/Ellipse\ 5.png);
+    background-image: url(../src/images/About/top.jpg);
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-position: center;
@@ -688,4 +688,52 @@ footer .social-media a:hover {
 
   .title-journey ul li {
     margin-bottom: 0.5rem;
+  }
+
+  .nav.nav-pills .nav-item {
+    margin-inline-end: 0.5rem;
+  }
+
+  .nav.nav-pills .nav-item:last-child {
+    margin-inline-end: 0;
+  }
+
+  .nav.nav-pills .nav-item .nav-link {
+    background-color: var(--input);
+    color: var(--black);
+    font-size: 1rem;
+  }
+
+  @media (width < 768px) {
+    .nav.nav-pills .nav-item .nav-link {
+      font-size: 0.875rem;
+    }
+  }
+
+  @media (width < 576px) {
+    .nav.nav-pills .nav-item .nav-link {
+      font-size: 0.75rem;
+    }
+  }
+
+  @media (width < 400px) {
+    .nav.nav-pills .nav-item .nav-link {
+      font-size: 0.6rem;
+    }
+  }
+
+  .nav.nav-pills .nav-item .nav-link.active {
+    background-color: var(--mainColor);
+    color: var(--white) !important;
+  }
+
+  .tab-pane .gallery-item {
+    overflow: hidden;
+  }
+  .tab-pane .gallery-item img {
+    transition: all 0.5s;
+  }
+
+  .tab-pane .gallery-item:hover img {
+    transform: scale(1.1);
   }
