@@ -2,7 +2,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
 
 
-
 :root {
     --mainColor: #c79c33;
     /* --secondColor: #a39b9b; */
@@ -64,12 +63,6 @@ a:focus {
     box-shadow: none;
 }
 
-/* i,
-img,
-video {
-    cursor: pointer;
-} */
-
 .main-color {
     color: var(--mainColor) !important;
 }
@@ -110,7 +103,6 @@ video {
     color: var(--white);
 }
 
-
 ::-webkit-scrollbar {
     width: 0.6rem;
 }
@@ -124,7 +116,6 @@ video {
     background-color: var(--secondColor) !important;
     border-radius: 20px !important;
 }
-
 
 /* navbar */
 .navbar.nav-total {
@@ -302,9 +293,7 @@ footer .social-media a:hover {
     transition: all 0.5s;
 }
 
-
 /* Responsive navbar */
-
 @media screen and (max-width: 991.9px) {
     .navbar.nav-total .navbar-nav li {
         margin: 0 0.75rem;
@@ -327,9 +316,7 @@ footer .social-media a:hover {
   }
 }
 
-
 /* footer */
-
 .footer h4 , .footer h5 {
     text-transform: capitalize;
     /* color: var(--mainColor); */
@@ -500,7 +487,6 @@ footer .social-media a:hover {
     .btn{
         font-size: 12px !important;
     }
-  
   }
 
 
@@ -631,18 +617,7 @@ footer .social-media a:hover {
     object-fit: fill;
   }
 
-
   /* About page */
-
-  .top-wave {
-    height: 60vh;
-    background-image: url(../src/images/About/top.jpg);
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    background-position: center;
-    background-size: cover;
-  }
-
   .headerSection {
     height: 70vh;
     background-repeat: no-repeat;
@@ -651,11 +626,7 @@ footer .social-media a:hover {
     background-size: cover;
   }
 
-
   @media screen and (max-width: 500px) {
-    .top-wave {
-      height: 35vh;
-    }
     .headerSection {
       height: 60vh;
     }
