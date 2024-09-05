@@ -1,17 +1,16 @@
 import React, { useEffect , useContext } from 'react';
-// import { Link, NavLink } from 'react-router-dom';
 import { langContext } from '../../componants/Context/store';
 import 'owl.carousel/dist/assets/owl.carousel.css';
 import 'owl.carousel/dist/assets/owl.theme.default.css';
 import WOW from 'wowjs';
 import $ from 'jquery';
-import step1 from '../../images/About/Ellipse 6.png';
-import step2 from '../../images/About/Ellipse 5.png';
-import step3 from '../../images/About/Ellipse 8.png';
-import step4 from '../../images/About/Ellipse 7 (1).png';
-import Location from '../../componants/Location/Location';
-
-
+import HeaderSection from '../../componants/Header-Section';
+import aboutImage from '../../images/About/top.jpg';
+import imgAboutHome from '../../images/Home/img5.png';
+import vision from '../../images/Home/img4.png';
+import mision from '../../images/Home/img3.png';
+import value from '../../images/Home/img2.png';
+import service from '../../images/Home/img7.png';
 
 export default function About() {
 
@@ -33,32 +32,28 @@ export default function About() {
     new WOW.WOW().init();
   }, []);
 
-  return ( <></> )
+  // return ( <></> )
 
   return ( 
     <>
       {/* top */}
-      <header className="top-wave">
-          <div className="container h-100 d-flex justify-content-center align-items-center text-center flex-column">
-              <h2 className='mb-3 text-white h1 wow fadeInDownBig text-capitalize' style={{fontWeight: '600'}} data-wow-duration="1s" data-wow-delay="0.5s">{isEng ? 'About Appe' : 'من نحـن'}</h2>
-              <p className="mb-0 position-relative wow fadeIn" style={{color: '#ddd' , fontWeight: '400' , width: '80%'}} data-wow-duration="1s" data-wow-delay="1s">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Lorem ipsum dolor sit amet.</p>
-          </div>
-      </header>
+      <HeaderSection image={aboutImage} />
 
       {/* about */}
-      <section className="pb-5 pt-3" dir={isEng ? 'ltr' : 'rtl'}>
-          <div className="container-fluid">
-              <div className=" row gx-0 gy-4 d-flex justify-content-center align-items-center">
+      <section className="about-home" dir={isEng ? 'ltr' : 'rtl'}>
+          <div className="container">
+              <div className="row gx-0 gx-lg-4 gy-4 gy-lg-0 d-flex justify-content-center align-items-center">
                   <div className="col-lg-6 col-11">
-                    <div className="wow fadeInRight" data-wow-duration="1.5s">
-                      <img src={isEng ? step1 : step1} className="w-100"
-                        alt="co-workers" />
+                    <div className="cont-img wow fadeInRight" data-wow-duration="1.5s">
+                      <img src={isEng ? imgAboutHome : imgAboutHome} alt="co-workers" />
                     </div>
                   </div>
                   <div className="col-lg-6 col-11">
                     <div className="wow fadeInLeft" data-wow-duration="1.5s">
                       <h2 className="text-black fw-bold mb-4 wow fadeInDownBig text-capitalize" data-wow-duration="1s" data-wow-delay="0.5s">{isEng ? 'About us' : 'من نحـن'}</h2>
-                      <p className="mb-3 py-1 wow fadeIn" style={{color: '#656565' , fontWeight: '400' , width: '85%'}} data-wow-duration="1s" data-wow-delay="1s">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptates, quo perferendis voluptatibus id sit commodi laborum corporis placeat, voluptatum eum ab iste autem et, vel rerum accusantium perspiciatis ipsam? Culpa accusamus odit fugit natus temporibus harum mollitia omnis, esse explicabo itaque perferendis quis nesciunt iusto recusandae porro! Cupiditate nam fugit similique doloremque assumenda, aliquid sequi libero laboriosam facilis aut aperiam corporis consequatur, optio officiis aspernatur adipisci quasi ipsum explicabo dicta esse minima sapiente commodi! Atque perspiciatis officiis eius consequatur dignissimos magni illo maiores fuga beatae, labore rem veritatis nesciunt harum. Iusto doloribus debitis asperiores sequi non ipsum facilis temporibus obcaecati.</p>
+                      <p className="mb-0 py-1 wow fadeIn" style={{color: '#656565' , fontWeight: '400' , width: '90%', lineHeight: '1.8'}} data-wow-duration="1s" data-wow-delay="1s">
+                        Passion for Creativity Carpentry Workshop is a workshop specialized in high-quality and creative woodwork. The workshop was founded by a group of specialized craftsmen who possess a great passion for the art of carpentry and the desire to provide the best products and services to customers.
+                      </p>
                     </div>
                   </div>
               </div>
@@ -67,85 +62,81 @@ export default function About() {
 
       {/* Journey */}
       <section className="pb-5">
-          <div className="main-title text-center pt-3 mb-4 mx-auto wow fadeInDownBig" style={{width: '85%'}} data-wow-duration="1s" data-wow-delay="0.5s">
+          <div className="main-title text-center py-4 mb-4 mx-auto wow fadeInDownBig" style={{width: '85%'}} data-wow-duration="2s" data-wow-delay="0.5s">
               <h2 className="fw-bold fs-1 mb-2">{isEng ? 'Our Journey' : 'رحلتنــا'}</h2>
               <p className="mx-auto mb-0" style={{color: '#656565'}}>{isEng ? 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?' : 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?'}</p>
           </div>
 
-          <div className="container-fluid">
-              <div className="row gy-4 gx-0 mb-3 d-flex justify-content-center justify-content-md-start align-items-center wow fadeInLeft" data-wow-duration="1.5s" dir={isEng ? 'ltr' : 'rtl'}>
+          <div className="container">
+              <div className="row gy-4 gx-md-5 gx-0 mb-4 d-flex justify-content-center justify-content-md-start align-items-center wow fadeInLeft" data-wow-duration="2.5s" dir={isEng ? 'ltr' : 'rtl'}>
                 <div className="col-md-4 col-11">
                   <div className="img-journey">
-                    <img src={isEng ? step1 : step2} alt="step" className='w-100' />
+                    <img src={isEng ? vision : vision} alt="step" className='w-100 rounded-2' />
                   </div>
                 </div>
                 <div className="col-md-8 col-11">
-                  <div className={`title-journey ${isEng ? 'ms-md-5 ms-0' : 'me-md-5 me-0'} position-relative`} style={{width: '85%'}}>
-                    <div className={`position-absolute main-color h1 ${isEng ? 'odd-number-en' : 'odd-number-ar'}`} style={{top: '-30px' , opacity: '40%'}}>1</div>
-                    <h3 className='mb-3 main-color' style={{fontWeight: '600'}}>{isEng ? 'Idea (May 2022)' : 'الفكرة (مايـو 2022)'}</h3>
-                    <p className="mx-auto mb-0" style={{color: '#656565'}}>{isEng ? 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?' : 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?'}</p>
+                  <div className={`title-journey position-relative`}>
+                    <div className={`position-absolute main-color h1 ${isEng ? 'odd-number-en' : 'odd-number-ar'}`} style={{top: '-20px' , opacity: '40%'}}>1</div>
+                    <h3 className='mb-3 main-color' style={{fontWeight: '600'}}>{isEng ? 'OUR VISION' : 'الفكرة (مايـو 2022)'}</h3>
+                    <p className="mx-auto mb-0" style={{color: '#656565' , fontWeight: '400' , lineHeight: '1.8'}}>{isEng ? 'At Passion for Carpentry, we strive to be the leader in the field of carpentry by providing unique and high-quality wood products that meet the needs and expectations of customers.' : 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?'}</p>
                   </div>
                 </div>
               </div>
-              <div className="row gy-4 gx-0 mb-3 d-flex justify-content-center justify-content-md-start align-items-center wow fadeInRight" data-wow-duration="1.5s" dir={isEng ? 'rtl' : 'ltr'}>
+              <div className="row gy-4 gx-md-5 gx-0 mb-4 d-flex justify-content-center justify-content-md-start align-items-center wow fadeInRight" data-wow-duration="2.5s" dir={isEng ? 'rtl' : 'ltr'}>
                 <div className="col-md-4 col-11">
                   <div className="img-journey">
-                    <img src={isEng ? step2 : step1} alt="step" className='w-100' />
+                    <img src={isEng ? mision : mision} alt="step" className='w-100 rounded-2' />
                   </div>
                 </div>
                 <div className="col-md-8 col-11">
-                  <div className={`title-journey ${isEng ? 'me-md-5 me-0' : 'ms-md-5 ms-0'} position-relative`} style={{width: '85%'}}>
-                    <div className={`position-absolute main-color h1 ${isEng ? 'even-number-en' :'even-number-ar'}`} style={{top: '-25px' , opacity: '40%'}}>2</div>
-                    <h3 className='mb-3 main-color' style={{fontWeight: '600'}}>{isEng ? 'Founded (Jul 2022)' : 'التأسيس (يوليو 2022)'}</h3>
-                    <p className="mx-auto mb-0" style={{color: '#656565'}}>{isEng ? 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?' : 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?'}</p>
+                  <div className={`title-journey position-relative`}>
+                    <div className={`position-absolute main-color h1 ${isEng ? 'even-number-en' :'even-number-ar'}`} style={{top: '-20px' , opacity: '40%'}}>2</div>
+                    <h3 className='mb-3 main-color' style={{fontWeight: '600'}}>{isEng ? 'OUR MISSION' : 'التأسيس (يوليو 2022)'}</h3>
+                    <p className="mx-auto mb-0" style={{color: '#656565' , fontWeight: '400' , lineHeight: '1.8'}}>{isEng ? 'Providing the best innovative and practical wood designs, using the finest types of wood and the latest technologies in manufacturing, while adhering to the highest quality standards.' : 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?'}</p>
                   </div>
                 </div>
               </div>
-              <div className="row gy-4 gx-0 mb-3 d-flex justify-content-center justify-content-md-start align-items-center wow fadeInLeft" data-wow-duration="1.5s" dir={isEng ? 'ltr' : 'rtl'}>
+              <div className="row gy-4 gx-md-5 gx-0 mb-4 d-flex justify-content-center justify-content-md-start align-items-center wow fadeInLeft" data-wow-duration="2.5s" dir={isEng ? 'ltr' : 'rtl'}>
                 <div className="col-md-4 col-11">
                   <div className="img-journey">
-                    <img src={isEng ? step3 : step4} alt="step" className='w-100' />
+                    <img src={isEng ? value : value} alt="step" className='w-100 rounded-2' />
                   </div>
                 </div>
                 <div className="col-md-8 col-11">
-                  <div className={`title-journey ${isEng ? 'ms-md-5 ms-0' : 'me-md-5 me-0'} position-relative`} style={{width: '85%'}}>
-                    <div className={`position-absolute main-color h1 ${isEng ? 'odd-number-en' : 'odd-number-ar'}`} style={{top: '-30px' , opacity: '40%'}}>3</div>
-                    <h3 className='mb-3 main-color' style={{fontWeight: '600'}}>{isEng ? 'First Project Launch (Nov 2022)' : 'إطلاق أول مشروع (نوفمبر 2022)'}</h3>
-                    <p className="mx-auto mb-0" style={{color: '#656565'}}>{isEng ? 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?' : 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?'}</p>
+                  <div className={`title-journey position-relative`}>
+                    <div className={`position-absolute main-color h1 ${isEng ? 'odd-number-en' : 'odd-number-ar'}`} style={{top: '-20px' , opacity: '40%'}}>3</div>
+                    <h3 className='mb-3 main-color' style={{fontWeight: '600'}}>{isEng ? 'OUR VALUES' : 'إطلاق أول مشروع (نوفمبر 2022)'}</h3>
+                    <p className="mx-auto mb-0" style={{color: '#656565' , fontWeight: '400' , lineHeight: '1.8'}}>
+                      <ul>
+                        <li><strong>Quality</strong>: We use the finest wood and materials to ensure long-lasting products.</li>
+                        <li><strong>Creativity</strong>: We believe that creativity is the core of our work, and we are always working to create new and distinctive designs.</li>
+                        <li><strong>Professionalism</strong>: We adhere to the highest standards of professionalism at all stages of work, from design to delivery.</li>
+                      </ul>
+                    </p>
                   </div>
                 </div>
               </div>
-              <div className="row gy-4 gx-0 d-flex justify-content-center justify-content-md-start align-items-center wow fadeInRight" data-wow-duration="1.5s" dir={isEng ? 'rtl' : 'ltr'}>
+              <div className="row gy-4 gx-md-5 gx-0 mb-2 d-flex justify-content-center justify-content-md-start align-items-center wow fadeInRight" data-wow-duration="2.5s" dir={isEng ? 'rtl' : 'ltr'}>
                 <div className="col-md-4 col-11">
                   <div className="img-journey">
-                    <img src={isEng ? step4 : step3} alt="step" className='w-100' />
+                    <img src={isEng ? service : service} alt="step" className='w-100 rounded-2' />
                   </div>
                 </div>
                 <div className="col-md-8 col-11">
-                  <div className={`title-journey ${isEng ? 'me-md-5 me-0' : 'ms-md-5 ms-0'} position-relative`} style={{width: '85%'}}>
-                    <div className={`position-absolute main-color h1 ${isEng ? 'even-number-en' :'even-number-ar'}`} style={{top: '-25px' , opacity: '40%'}}>4</div>
-                    <h3 className='mb-3 main-color' style={{fontWeight: '600'}}>{isEng ? 'Our Success (Des 2022)' : 'الحصــاد (ديسمبر 2022)'}</h3>
-                    <p className="mx-auto mb-0" style={{color: '#656565'}}>{isEng ? 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?' : 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?'}</p>
+                  <div className={`title-journey position-relative`}>
+                    <div className={`position-absolute main-color h1 ${isEng ? 'even-number-en' :'even-number-ar'}`} style={{top: '-20px', opacity: '40%'}}>4</div>
+                    <h3 className='mb-3 main-color' style={{fontWeight: '600'}}>{isEng ? 'OUR SERVICES' : 'الحصــاد (ديسمبر 2022)'}</h3>
+                    <p className="mx-auto mb-0" style={{color: '#656565' , fontWeight: '400' , lineHeight: '1.8'}}>
+                      <ul>
+                        <li>Design and manufacture of home and office furniture.</li>
+                        <li>Implementation of customized wood projects according to the customer's request.</li>
+                        <li>Providing consultations on the design and selection of suitable furniture.</li>
+                      </ul>
+                    </p>
                   </div>
                 </div>
               </div>
           </div>
-      </section>
-
-      {/* Testimonials-home */}
-      <section className="pb-3" dir={isEng ? 'ltr' : 'rtl'}>
-        <div className="container-fluid">
-          <div className="row gy-4 d-flex justify-content-center align-items-center">
-            <div className="col-10">
-              <div className="main-title text-center pt-3 mb-4 wow fadeInDownBig" data-wow-duration="1s" data-wow-delay="0.5s">
-                <h2 className="fw-bold fs-1 mb-2">{isEng ? 'Testimonials' : 'آراء العملاء'}</h2>
-                <p className="mx-auto mb-0" style={{color: '#656565'}}>{isEng ? 'Lorem ipsum, dolor sit amet consectetur adipisicing elit.' : 'Lorem ipsum, dolor sit amet consectetur adipisicing elit.'}</p>
-              </div>
-            </div>
-            
-            <Location />
-          </div>
-        </div>
       </section>
     </>
   )

@@ -20,6 +20,9 @@ export default function Location() {
     const options = {
         items: 1,
         responsiveClass: true,
+        autoplayHoverPause: true,
+        margin: 20,
+        smartSpeed: 1000,
         nav: false,
         dots: true,
         loop: true,
@@ -70,13 +73,13 @@ export default function Location() {
   return (
     <div className="col-12">
         <div className="img-location row d-flex justify-content-center align-items-center">
-            <div className="col-lg-6 col-md-8 col-10">
+            <div className="col-lg-6 col-md-8 col-sm-10 col-11">
                 <OwlCarousel {...options} className='wow fadeIn' data-wow-duration="1.5s" data-wow-delay="0.5s">
                     {items.map(({id, name, comment, img}) => (
                         <div key={id} className="slide rounded-4 p-5 bg-white d-flex justify-content-center flex-column">
                             <p className='mb-4 text-center' style={{fontWeight: '600'}}>{comment}</p>
                             <div className="author d-flex align-items-center">
-                                <img src={img} alt="author" className={isEng ? 'me-3' : 'ms-3'} />
+                                <img src={img} alt="author" loading='lazy' className={isEng ? 'me-3' : 'ms-3'} />
                                 <h6 className='mb-0 text-black fw-bold' style={{fontWeight: '600'}}>{name}</h6>
                             </div>
                         </div>

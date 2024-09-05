@@ -311,9 +311,12 @@ footer .social-media a:hover {
     }
 }
 @media screen and (max-width: 767.9px) {
-    .navbar.nav-total .navbar-nav li {
-        margin: 1rem 0;
-    }
+  .navbar.nav-total {
+    padding-block: 1rem !important;
+  }
+  .navbar.nav-total .navbar-nav li {
+      margin: 1rem 0;
+  }
 }
 
 @media screen and (max-width: 767.9px) {
@@ -632,17 +635,29 @@ footer .social-media a:hover {
   /* About page */
 
   .top-wave {
-    height: 45vh;
-    background-image: url(../src/images/About/Ellipse\ 9.png);
+    height: 60vh;
+    background-image: url(../src/images/About/Ellipse\ 5.png);
     background-repeat: no-repeat;
-    background-position: center center;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+  }
+
+  .headerSection {
+    height: 70vh;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
     background-size: cover;
   }
 
 
-  @media screen and (max-width: 510px) {
+  @media screen and (max-width: 500px) {
     .top-wave {
       height: 35vh;
+    }
+    .headerSection {
+      height: 60vh;
     }
   }
 
@@ -666,3 +681,11 @@ footer .social-media a:hover {
     left: -25px;
   }
 
+  .title-journey ul {
+    list-style-position: outside;
+    padding-inline-start: 20px;
+  }
+
+  .title-journey ul li {
+    margin-bottom: 0.5rem;
+  }

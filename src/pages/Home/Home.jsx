@@ -15,7 +15,6 @@ import imgTop10 from '../../images/Home/img5.png';
 import imgTop11 from '../../images/Home/img6.png';
 import imgTop12 from '../../images/Home/img7.png';
 import imgAboutHome from '../../images/Home/img5.png';
-// import imgAboutHomer from '../../images/Home/About us (1).png';
 import { BsArrowRight , BsArrowLeft } from 'react-icons/bs';
 import WOW from 'wowjs';
 import $ from 'jquery';
