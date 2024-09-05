@@ -186,14 +186,14 @@ export default function Home() {
           <div className="container">
               <div className="row gx-0 gx-lg-4 gy-4 gy-lg-0 d-flex justify-content-center align-items-center">
                   <div className="col-lg-6 col-11">
-                    <div className="cont-img wow fadeInRight" data-wow-duration="1.5s">
+                    <div className="cont-img wow fadeInRight" data-wow-duration="2.5s">
                       <img src={isEng ? imgAboutHome : imgAboutHome} alt="co-workers" />
                     </div>
                   </div>
                   <div className="col-lg-6 col-11">
-                    <div className="wow fadeInLeft" data-wow-duration="1.5s">
-                      <h2 className="text-black fw-bold mb-4 wow fadeInDownBig text-capitalize" data-wow-duration="1s" data-wow-delay="0.5s">{isEng ? 'About us' : 'من نحـن'}</h2>
-                      <p className="mb-4 py-1 wow fadeIn" style={{color: '#656565' , fontWeight: '400' , width: '90%', lineHeight: '1.8'}} data-wow-duration="1s" data-wow-delay="1s">
+                    <div className="wow fadeInLeft" data-wow-duration="2.5s">
+                      <h2 className="text-black fw-bold mb-4 wow fadeInDownBig text-capitalize" data-wow-duration="1.5s" data-wow-delay="0.5s">{isEng ? 'About us' : 'من نحـن'}</h2>
+                      <p className="mb-4 py-1 wow fadeIn" style={{color: '#656565' , fontWeight: '400' , width: '90%', lineHeight: '1.8'}} data-wow-duration="1.5s" data-wow-delay="1s">
                         Passion for Creativity Carpentry Workshop is a workshop specialized in high-quality and creative woodwork. The workshop was founded by a group of specialized craftsmen who possess a great passion for the art of carpentry and the desire to provide the best products and services to customers.
                       </p>
                       {/* <div className="buttons wow fadeInUpBig" data-wow-duration="1s" data-wow-delay="0.5s">
@@ -211,7 +211,7 @@ export default function Home() {
         <div className="container">
           <div className="row gy-4 d-flex justify-content-center align-items-center">
             <div className="col-10">
-              <div className="main-title text-center wow fadeInDownBig" data-wow-duration="1s" data-wow-delay="0.5s">
+              <div className="main-title text-center wow fadeInDownBig" data-wow-duration="2s" data-wow-delay="0.5s">
                 <h2 className="fw-bold fs-1 mb-2">{isEng ? 'Gallery' : 'معرض الأعمال'}</h2>
                 <p className="mx-auto mb-0" style={{color: '#656565', lineHeight: '1.8'}}>{isEng ? 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?' : 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?'}</p>
               </div>
@@ -220,15 +220,15 @@ export default function Home() {
             <div className="row gy-4 gx-xl-5 gx-lg-4 gx-md-3 gx-0 d-flex justify-content-center justify-content-lg-start align-items-center">
                 {galleryImgs.map((port , i) => (
                     <div key={i} className="col-lg-4 col-md-6 col-11">
-                      <div className={`port-item rounded-4 wow ${state[i]}`} data-wow-duration="1.5s" data-wow-delay={`${del[i]}`}>
+                      <div className={`port-item rounded-4 wow ${state[i]}`} data-wow-duration="2s" data-wow-delay={`${del[i]}`}>
                         <img src={port.img} className='w-100 rounded-4' style={{height: '300px'}} alt="port" />
                       </div>
                     </div>
                 ))}
             </div>
             
-            <div className="buttons text-center mt-5 wow fadeInUpBig">
-              <Link to="../gallery" className="btn second-btn px-5" data-wow-duration="1s" data-wow-delay="0.5s">{isEng ? 'View Our Gallery' : 'المزيـــد'}</Link>
+            <div className="buttons text-center mt-5 wow fadeInUpBig" data-wow-duration="1.5s" data-wow-delay="0.5s">
+              <Link to="../gallery" className="btn second-btn px-5" >{isEng ? 'View Our Gallery' : 'المزيـــد'}</Link>
             </div>
           </div>
         </div>
@@ -239,7 +239,7 @@ export default function Home() {
         <div className="container-fluid">
           <div className="row gy-4 d-flex justify-content-center align-items-center">
             <div className="col-10">
-              <div className="main-title text-center pt-3 mb-4 wow fadeInDownBig" data-wow-duration="1s" data-wow-delay="0.5s">
+              <div className="main-title text-center pt-3 mb-4 wow fadeInDownBig" data-wow-duration="2s" data-wow-delay="0.5s">
                 <h2 className="fw-bold fs-1 mb-2">{isEng ? 'Testimonials' : 'آراء العملاء'}</h2>
                 <p className="mx-auto mb-0" style={{color: '#656565'}}>{isEng ? 'Lorem ipsum, dolor sit amet consectetur adipisicing elit.' : 'Lorem ipsum, dolor sit amet consectetur adipisicing elit.'}</p>
               </div>
