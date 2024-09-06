@@ -300,9 +300,6 @@ footer .social-media a:hover {
     }
 }
 @media screen and (max-width: 767.9px) {
-  .navbar.nav-total {
-    padding-block: 1rem !important;
-  }
   .navbar.nav-total .navbar-nav li {
       margin: 1rem 0;
   }
@@ -707,4 +704,8 @@ footer .social-media a:hover {
 
   .tab-pane .gallery-item:hover img {
     transform: scale(1.1);
+  }
+
+  input::placeholder, textarea::placeholder {
+    font-size: 0.875rem;
   }

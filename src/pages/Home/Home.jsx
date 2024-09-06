@@ -213,7 +213,7 @@ export default function Home() {
             <div className="col-10">
               <div className="main-title text-center wow fadeInDownBig" data-wow-duration="2s" data-wow-delay="0.5s">
                 <h2 className="fw-bold fs-1 mb-2">{isEng ? 'Gallery' : 'معرض الأعمال'}</h2>
-                <p className="mx-auto mb-0" style={{color: '#656565', lineHeight: '1.8'}}>{isEng ? 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?' : 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?'}</p>
+                <p className="mx-auto mb-0" style={{color: '#656565', lineHeight: '1.8'}}>{isEng ? 'Shaghaf is here to Help you to achieve your dreams' : 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?'}</p>
               </div>
             </div>
             
@@ -235,7 +235,7 @@ export default function Home() {
       </section>
 
       {/* Testimonials-home */}
-      <section className="py-5" dir={isEng ? 'ltr' : 'rtl'}>
+      {/* <section className="py-5" dir={isEng ? 'ltr' : 'rtl'}>
         <div className="container-fluid">
           <div className="row gy-4 d-flex justify-content-center align-items-center">
             <div className="col-10">
@@ -249,7 +249,7 @@ export default function Home() {
 
           </div>
         </div>
-      </section>
+      </section> */}
 
     </>
   )

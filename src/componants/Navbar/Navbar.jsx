@@ -1,5 +1,5 @@
 import React, { useContext, useState } from 'react';
-import imgLogo from '../../images/Home/logozari.png';
+import imgLogo from '../../images/Home/logo.png';
 import { NavLink } from 'react-router-dom';
 import { langContext } from '../Context/store';
 import $ from 'jquery';
@@ -8,14 +8,11 @@ import $ from 'jquery';
 
 export default function Navbar() {
 
-
     const [isActive, setActive] = useState(false);
-
 
     const handelClick = () => {
         setActive(!isActive);
     }
-
 
     const closeNavbar = () => {
         if(isActive === true && $('body, html').width() < 992) {
@@ -24,7 +21,6 @@ export default function Navbar() {
             $('.navbar .collapse').removeClass('show')
         }
     }
-
 
     let { isEng ,
         //  changeLang
@@ -48,7 +44,6 @@ export default function Navbar() {
     //         changeDir();
     //     }
     // }, [isEng]);
-
 
 
     const totalLinks = [
@@ -115,12 +110,11 @@ export default function Navbar() {
     ]
 
 
-
     return (
         
-        <nav id='navbar' className="navbar navbar-expand-md fixed-top py-4 nav-total" dir={isEng ? 'ltr' : 'rtl'}>
+        <nav id='navbar' className="navbar navbar-expand-md fixed-top py-1 nav-total" dir={isEng ? 'ltr' : 'rtl'}>
             <div className="container">
-                <NavLink to='home' className="navbar-brand"><img src={imgLogo} alt="shaghaf logo" style={{width: '100px'}} /></NavLink>
+                <NavLink to='home' className="navbar-brand"><img src={imgLogo} alt="shaghaf logo" style={{width: '50px', height: '80px'}} /></NavLink>
                 <button className={`navbar-toggler ${isActive ? 'convert' : ''}`} onClick={handelClick} type="button" data-bs-toggle="collapse"
                     data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
                     aria-label="Toggle navigation">
