@@ -3,7 +3,7 @@ import React, { useEffect } from 'react';
 // import { langContext } from '../../componants/Context/store';
 import WOW from 'wowjs';
 import $ from 'jquery';
-import img from '../../images/Notfound/404 Error-cuate 1.png';
+import img from '../../images/Notfound/notfound.jpg';
 
 
 
@@ -24,10 +24,10 @@ export default function Terms() {
   return (
     <>
       {/* top */}
-      <header className="mt-5">
+      <header className="mt-5 pt-lg-0 pt-5">
           <div className="container d-flex justify-content-center align-items-center text-center">
             <div className="w-75">
-              <img src={img} className='w-75 wow fadeIn' data-wow-duration='1.5s' alt="notfound" />
+              <img src={img} style={{width: '50%'}} className='wow fadeIn' data-wow-duration='1.5s' alt="notfound" />
             </div>
           </div>
       </header>

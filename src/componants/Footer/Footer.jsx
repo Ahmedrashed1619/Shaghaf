@@ -105,7 +105,7 @@ export default function Footer() {
                                                 <span className={`${isEng ? 'me-3' : 'ms-3'}`}><i className="fa-solid fa-phone"></i></span>
                                                 <a rel='noopener noreferrer' target="_blank" className='mb-0' href="tel:0586873870">{isEng ? ' 0586873870' : '4403 002 92 966+ '}</a>
                                             </div>
-                                            <div className="phone d-flex justify-content-start align-items-center">
+                                            <div className="phone d-flex justify-content-start align-items-center mb-2">
                                                 <span className={`${isEng ? 'me-3' : 'ms-3'}`}><i className="fa-solid fa-envelope"></i></span>
                                                 <a rel='noopener noreferrer' target="_blank" className='mb-0' href="mailto: info@shaghafalibdaa.com">info@shaghafalibdaa.com</a>
                                             </div>
@@ -116,7 +116,7 @@ export default function Footer() {
                         </div>
                     </div>
 
-                    <div style={{width: '100%' , height: '1px' , backgroundColor: 'rgba(238, 238, 238, 0.75)' , marginBlock: '1rem'}}></div>
+                    <div style={{width: '100%' , height: '1px' , backgroundColor: 'rgba(238, 238, 238, 0.75)' , marginBlock: '1.25rem'}}></div>
 
                     <div class="copyright row d-flex justify-content-center align-items-center gx-md-4 gx-0 gy-3 gy-md-4">
                         <div class="col-lg-8 col-md-7">

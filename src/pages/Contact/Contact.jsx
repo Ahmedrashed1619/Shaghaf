@@ -4,7 +4,7 @@ import WOW from 'wowjs';
 import $ from 'jquery';
 import EmailForm from '../../componants/EmailForm';
 import HeaderSection from '../../componants/Header-Section';
-import cobtactImage from '../../images/Gallery/top4.jpg';
+import contactImage from '../../images/Home/contact.jpg';
 
 export default function Contact() {
 
@@ -30,7 +30,7 @@ export default function Contact() {
   return (
     <>
       {/* top */}
-      <HeaderSection image={cobtactImage} />
+      <HeaderSection image={contactImage} />
 
       {/* contact */}
       <section className="pb-5 pt-3" dir={isEng ? 'ltr' : 'rtl'}>
