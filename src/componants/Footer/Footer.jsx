@@ -93,19 +93,19 @@ export default function Footer() {
                                     <div className="links-foot d-flex justify-content-center flex-column">
                                         <div className="navigate mt-lg-5">
                                             <h4 className="mb-4">{isEng ? 'Contact us' : 'تواصــل معنـــا'}</h4>
-                                            <div className="phone d-flex justify-content-start align-items-center mb-2">
+                                            <div className="d-flex justify-content-start align-items-center mb-3">
                                                 <span className={`${isEng ? 'me-3' : 'ms-3'}`}><i className="fa-solid fa-location-dot"></i></span>
                                                 <a rel='noopener noreferrer' target="_blank" className='mb-0 location' href="https://www.google.com/maps/place/%D8%B4%D8%BA%D9%81+%D8%A7%D9%84%D8%A7%D8%A8%D8%AF%D8%A7%D8%B9+%D9%84%D9%84%D9%86%D8%AC%D8%A7%D8%B1%D8%A9%E2%80%AD/@25.357139,55.628606,17z/data=!4m6!3m5!1s0x3ef5f3001c3059b1:0x4d18dc96889083f4!8m2!3d25.357139!4d55.628606!16s%2Fg%2F11w8lyf3cl?entry=ttu&g_ep=EgoyMDI0MDgyOC4wIKXMDSoASAFQAw%3D%3D">{isEng ? '9J5H+27M - Al Sajaah - Emirates Industrial City - Sharjah - United Arab Emirates' : 'مكتب الرياض: 8491 طريق انس بن مالك تقاطع طريق عثمان بن عفان النرجس - الرياض - المملكة العربية السعودية.'}</a>
                                             </div>
-                                            <div className="phone d-flex justify-content-start align-items-center mb-2">
+                                            <div className="d-flex justify-content-start align-items-center mb-3">
                                                 <span className={`${isEng ? 'me-3' : 'ms-3'}`}><i class="fa-solid fa-blender-phone"></i></span>
                                                 <a rel='noopener noreferrer' target="_blank" className='mb-0' href="tel:068815236">{isEng ? ' 068815236' : '4403 002 92 966+ '}</a>
                                             </div>
-                                            <div className="phone d-flex justify-content-start align-items-center mb-2">
+                                            <div className="d-flex justify-content-start align-items-center mb-3">
                                                 <span className={`${isEng ? 'me-3' : 'ms-3'}`}><i className="fa-solid fa-phone"></i></span>
                                                 <a rel='noopener noreferrer' target="_blank" className='mb-0' href="tel:0586873870">{isEng ? ' 0586873870' : '4403 002 92 966+ '}</a>
                                             </div>
-                                            <div className="phone d-flex justify-content-start align-items-center mb-2">
+                                            <div className="d-flex justify-content-start align-items-center mb-3">
                                                 <span className={`${isEng ? 'me-3' : 'ms-3'}`}><i className="fa-solid fa-envelope"></i></span>
                                                 <a rel='noopener noreferrer' target="_blank" className='mb-0' href="mailto: info@shaghafalibdaa.com">info@shaghafalibdaa.com</a>
                                             </div>
