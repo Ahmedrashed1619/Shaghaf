@@ -60,7 +60,7 @@ export default function Footer() {
                         <div className="col-lg-5 col-11">
                             <div className="logo-footer">
                                 <div className="cont-imgFooter">
-                                    <img src={imgLogo} className='mb-3 ms-5' style={{width : '120px', height: '120px'}} alt="logo" />
+                                    <img src={imgLogo} className='mb-3 ms-5' style={{width : '120px'}} alt="logo" />
                                 </div>
                                 <p style={{width: '90%'}}>Passion for Creativity Carpentry Workshop is a workshop specialized in high-quality and creative woodwork.</p>
                             </div>

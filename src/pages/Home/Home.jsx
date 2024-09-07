@@ -7,13 +7,15 @@ import imgTop2 from '../../images/Home/imgtop (2).jpg';
 import imgTop3 from '../../images/Home/imgtop (3).jpg';
 import imgTop4 from '../../images/Home/imgtop (4).jpg';
 import imgTop5 from '../../images/Home/imgtop (5).jpg';
-import imgTop6 from '../../images/Home/img1.jpg';
+import imgTop6 from '../../images/Gallery/living (10).jpg';
 import imgTop7 from '../../images/Home/img2.jpg';
 import imgTop8 from '../../images/Home/img3.jpg';
 import imgTop9 from '../../images/Home/img4.jpg';
 import imgTop10 from '../../images/Home/img5 (2).jpg';
 import imgTop11 from '../../images/Home/img6.jpg';
-import imgTop12 from '../../images/Home/img7.jpg';
+import imgTop13 from '../../images/Gallery//bed (4).jpg';
+import imgTop14 from '../../images/Gallery/bed (5).jpg';
+import imgTop15 from '../../images/Gallery/living (6).jpg';
 import imgAboutHome from '../../images/Home/img5.jpg';
 import { BsArrowRight , BsArrowLeft } from 'react-icons/bs';
 import WOW from 'wowjs';
@@ -107,7 +109,7 @@ export default function Home() {
   
   const galleryImgs =[
     {
-      img: imgTop,
+      img: imgTop13,
     },
     {
       img: imgTop1,
@@ -118,11 +120,11 @@ export default function Home() {
     {
       img: imgTop3,
     },
-    // {
-    //   img: imgTop4,
-    // },
     {
-      img: imgTop5,
+      img: imgTop14,
+    },
+    {
+      img: imgTop15,
     },
     {
       img: imgTop6,
@@ -141,9 +143,6 @@ export default function Home() {
     },
     {
       img: imgTop11,
-    },
-    {
-      img: imgTop12,
     },
   ]
 

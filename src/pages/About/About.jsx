@@ -6,11 +6,11 @@ import WOW from 'wowjs';
 import $ from 'jquery';
 import HeaderSection from '../../componants/Header-Section';
 import aboutImage from '../../images/About/top.jpg';
-import imgAboutHome from '../../images/Home/img5.jpg';
+import imgAboutHome from '../../images/Gallery/living (10).jpg';
 import vision from '../../images/Home/img4.jpg';
 import mision from '../../images/Home/img3.jpg';
 import value from '../../images/Home/img2.jpg';
-import service from '../../images/Home/img7.jpg';
+import service from '../../images/Home/img5 (2).jpg';
 
 export default function About() {
 
