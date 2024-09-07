@@ -7,19 +7,19 @@ import imgTop2 from '../../images/Home/imgtop (2).jpg';
 import imgTop3 from '../../images/Home/imgtop (3).jpg';
 import imgTop4 from '../../images/Home/imgtop (4).jpg';
 import imgTop5 from '../../images/Home/imgtop (5).jpg';
-import imgTop6 from '../../images/Home/img1.png';
-import imgTop7 from '../../images/Home/img2.png';
-import imgTop8 from '../../images/Home/img3.png';
-import imgTop9 from '../../images/Home/img4.png';
-import imgTop10 from '../../images/Home/img5.png';
-import imgTop11 from '../../images/Home/img6.png';
-import imgTop12 from '../../images/Home/img7.png';
-import imgAboutHome from '../../images/Home/img5.png';
+import imgTop6 from '../../images/Home/img1.jpg';
+import imgTop7 from '../../images/Home/img2.jpg';
+import imgTop8 from '../../images/Home/img3.jpg';
+import imgTop9 from '../../images/Home/img4.jpg';
+import imgTop10 from '../../images/Home/img5 (2).jpg';
+import imgTop11 from '../../images/Home/img6.jpg';
+import imgTop12 from '../../images/Home/img7.jpg';
+import imgAboutHome from '../../images/Home/img5.jpg';
 import { BsArrowRight , BsArrowLeft } from 'react-icons/bs';
 import WOW from 'wowjs';
 import $ from 'jquery';
 
-import Location from '../../componants/Location/Location';
+// import Location from '../../componants/Location/Location';
 
 
 

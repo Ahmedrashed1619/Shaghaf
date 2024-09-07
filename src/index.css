@@ -542,6 +542,7 @@ footer .social-media a:hover {
 
   .about-home .cont-img img {
     width: 100%;
+    max-height: 400px;
     /* border-radius: 0.5rem; */
     transition: all 0.5s;
   }
@@ -708,4 +709,8 @@ footer .social-media a:hover {
 
   input::placeholder, textarea::placeholder {
     font-size: 0.875rem;
+  }
+
+  textarea {
+    resize: none;
   }

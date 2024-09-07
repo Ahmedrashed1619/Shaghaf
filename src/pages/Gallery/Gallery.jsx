@@ -10,15 +10,15 @@ import img5 from '../../images/Gallery/co (5).jpg';
 import img6 from '../../images/Gallery/co (6).jpg';
 import img7 from '../../images/Gallery/co (7).jpg';
 import img8 from '../../images/Gallery/co (8).jpg';
-import img9 from '../../images/Home/img3.png';
-import img10 from '../../images/Home/img7.png';
-import img12 from '../../images/Gallery/bed (2).jpg';
-import img13 from '../../images/Gallery/bed (3).jpg';
-import img14 from '../../images/Gallery/bed (4).jpg';
-import img15 from '../../images/Gallery/bed (5).jpg';
-import img16 from '../../images/Gallery/bed (6).jpg';
-import img17 from '../../images/Gallery/bed (7).jpg';
-import img18 from '../../images/Gallery/bed (8).jpg';
+import img9 from '../../images/Home/img3.jpg';
+import img10 from '../../images/Gallery/bed (2).jpg';
+import img12 from '../../images/Gallery/bed (3).jpg';
+import img13 from '../../images/Gallery/bed (4).jpg';
+import img14 from '../../images/Gallery/bed (5).jpg';
+import img15 from '../../images/Gallery/bed (6).jpg';
+import img16 from '../../images/Gallery/bed (7).jpg';
+import img17 from '../../images/Gallery/bed (8).jpg';
+import img18 from '../../images/Gallery/bed (9).jpg';
 import img20 from '../../images/Gallery/bed (10).jpg';
 import img21 from '../../images/Home/imgtop (1).jpg';
 import img24 from '../../images/Gallery/living (3).jpg';
@@ -131,7 +131,7 @@ export default function Gallery() {
 
                         <div className="tab-pane fade" id="pills-co" role="tabpanel" aria-labelledby="pills-co-tab" tabIndex="0">
                             <div className="row gy-4 gx-0 gx-lg-5 gx-md-4 d-flex justify-content-center justify-content-lg-start align-items-center">
-                                {galleryImgs.slice(0,8).map(({img, state, del}, i) => (
+                                {galleryImgs.slice(0,6).map(({img, state, del}, i) => (
                                     <div key={i} className="col-lg-4 col-md-6 col-11">
                                         <div className={`gallery-item rounded-4 wow`}>
                                             <img src={img} className='w-100 rounded-4' loading='lazy' style={{height: '300px'}} alt="gallery" />
@@ -143,7 +143,7 @@ export default function Gallery() {
 
                         <div className="tab-pane fade" id="pills-bedrooms" role="tabpanel" aria-labelledby="pills-bedrooms-tab" tabIndex="0">
                             <div className="row gy-4 gx-0 gx-lg-5 gx-md-4 d-flex justify-content-center justify-content-lg-start align-items-center">
-                                {galleryImgs.slice(8,17).map(({img, state, del}, i) => (
+                                {galleryImgs.slice(6,17).map(({img, state, del}, i) => (
                                     <div key={i} className="col-lg-4 col-md-6 col-11">
                                         <div className={`gallery-item rounded-4 wow`}>
                                             <img src={img} className='w-100 rounded-4' loading='lazy' style={{height: '300px'}} alt="gallery" />
