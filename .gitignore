@@ -12,6 +12,10 @@
 # "homepage": "http://www.shaghafalibdaa.com",
 /build
 
+#for email from emailjs
+#email => Fadimalas40@gmail.com
+#password => fadimalas
+
 # misc
 .DS_Store
 .env.local

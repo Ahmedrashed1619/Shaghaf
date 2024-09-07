@@ -23,15 +23,12 @@ export default function EmailForm() {
             from_name: name,
             from_email: email,
             from_phone: phone,
-            to_name: 'Ahmed Rashed',
-            // to_name: 'Fadi Malas',
+            to_name: 'Fadi Malas',
             message: message
         };
-        const serviceId = 'service_5kj2f8m';
-        const templateId = 'template_pso98ed';
-        // const templateId = 'template_b72enjg';
-        const publicKey = 'KrqnbuW9dXkylO-sJ';
-        // const publicKey = 'S9EA1KOgJLk_NS73V';
+        const serviceId = 'service_hjy32z4';
+        const templateId = 'template_b72enjg';
+        const publicKey = 'S9EA1KOgJLk_NS73V';
 
         // using axios instead of emailjs
         // const data = {
