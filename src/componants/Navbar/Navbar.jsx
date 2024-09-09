@@ -116,7 +116,7 @@ export default function Navbar() {
           <img
             src={imgLogo}
             alt="shaghaf logo"
-            style={{ width: "50px", height: "80px" }}
+            style={{ width: "50px" }}
           />
         </NavLink>
         <button

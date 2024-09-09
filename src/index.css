@@ -124,6 +124,34 @@ a:focus {
     background-color: rgb(0, 0, 0, 0.85);
 }
 
+.navbar.nav-total .navbar-brand img {
+  height: 80px;
+}
+
+@media (width < 992px) {
+    .navbar.nav-total .navbar-brand img {
+        height: 75px;
+    }
+}
+
+@media (width < 768px) {
+    .navbar.nav-total .navbar-brand img {
+        height: 70px;
+    }
+}
+
+@media (width < 576px) {
+    .navbar.nav-total .navbar-brand img {
+        height: 65px;
+    }
+}
+
+@media (width < 450px) {
+    .navbar.nav-total .navbar-brand img {
+        height: 60px;
+    }
+}
+
 .navbar.nav-total .navbar-toggler {
     transition: all 0.25s;
     position: relative;
@@ -454,7 +482,7 @@ footer .social-media a:hover {
   
   }
   
-  @media screen and (max-width: 400px) {
+  /* @media screen and (max-width: 400px) {
   
     h1 , .fs-1 , .h1{
         font-size: 24px !important;
@@ -484,7 +512,7 @@ footer .social-media a:hover {
     .btn{
         font-size: 12px !important;
     }
-  }
+  } */
 
 
   /* header-home */
@@ -510,7 +538,7 @@ footer .social-media a:hover {
   }
   @media (width < 500px) {
     header .carousel-item img {
-      height: 70vh;
+      height: 60vh;
     }
   }
 
@@ -542,9 +570,21 @@ footer .social-media a:hover {
 
   .about-home .cont-img img {
     width: 100%;
-    max-height: 400px;
+    height: 350px;
     /* border-radius: 0.5rem; */
     transition: all 0.5s;
+  }
+
+  @media (width < 768px) {
+    .about-home .cont-img img {
+      height: 300px;
+    }
+  }
+
+  @media (width < 576px) {
+    .about-home .cont-img img {
+      height: 250px;
+    }
   }
 
   .about-home .cont-img:hover img {
@@ -566,7 +606,14 @@ footer .social-media a:hover {
   }
 
   .port-item img {
+    height: 300px;
     transition: all 0.5s;
+  }
+
+  @media (width < 768px) {
+    .port-item img {
+      height: 250px;
+    }
   }
   
   .port-item:hover img {
@@ -700,7 +747,14 @@ footer .social-media a:hover {
     overflow: hidden;
   }
   .tab-pane .gallery-item img {
+    height: 300px;
     transition: all 0.5s;
+  }
+
+  @media (width < 768px) {
+    .tab-pane .gallery-item img {
+      height: 250px;
+    }
   }
 
   .tab-pane .gallery-item:hover img {

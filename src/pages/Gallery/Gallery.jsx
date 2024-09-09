@@ -112,7 +112,7 @@ export default function Gallery() {
                                 {galleryImgs.map(({img, state, del}, i) => (
                                     <div key={i} className="col-lg-4 col-md-6 col-11">
                                         <div className={`gallery-item rounded-4 wow ${state}`}>
-                                            <img src={img} className='w-100 rounded-4' loading='lazy' style={{height: '300px'}} alt="gallery" />
+                                            <img src={img} className='w-100 rounded-4' loading='lazy' alt="gallery" />
                                         </div>
                                     </div>
                                 ))}
@@ -124,7 +124,7 @@ export default function Gallery() {
                                 {galleryImgs.slice(6,17).map(({img, state, del}, i) => (
                                     <div key={i} className="col-lg-4 col-md-6 col-11">
                                         <div className={`gallery-item rounded-4 wow ${state}`}>
-                                            <img src={img} className='w-100 rounded-4' loading='lazy' style={{height: '300px'}} alt="gallery" />
+                                            <img src={img} className='w-100 rounded-4' loading='lazy' alt="gallery" />
                                         </div>
                                     </div>
                                 ))}
@@ -136,7 +136,7 @@ export default function Gallery() {
                                 {galleryImgs.slice(17, ).map(({img, state, del}, i) => (
                                     <div key={i} className="col-lg-4 col-md-6 col-11">
                                         <div className={`gallery-item rounded-4 wow ${state}`}>
-                                            <img src={img} className='w-100 rounded-4' loading='lazy' style={{height: '300px'}} alt="gallery" />
+                                            <img src={img} className='w-100 rounded-4' loading='lazy' alt="gallery" />
                                         </div>
                                     </div>
                                 ))}

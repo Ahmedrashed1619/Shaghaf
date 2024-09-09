@@ -211,7 +211,7 @@ export default function Home() {
             <div className="col-10">
               <div className="main-title text-center wow fadeInDownBig" data-wow-duration="2s" data-wow-delay="0.5s">
                 <h2 className="fw-bold fs-1 mb-2">{isEng ? 'Gallery' : 'معرض الأعمال'}</h2>
-                <p className="mx-auto mb-0" style={{color: '#656565', lineHeight: '1.8'}}>{isEng ? 'Shaghaf is here to Help you to achieve your dreams' : 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?'}</p>
+                <p className="mx-auto mb-0" style={{color: '#656565', lineHeight: '1.8'}}>{isEng ? 'Shaghaf is here to help you to achieve your dreams' : 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?'}</p>
               </div>
             </div>
             
@@ -219,7 +219,7 @@ export default function Home() {
                 {galleryImgs.map((port , i) => (
                     <div key={i} className="col-lg-4 col-md-6 col-11">
                       <div className={`port-item rounded-4 wow ${state[i]}`} data-wow-duration="2s" data-wow-delay={`${del[i]}`}>
-                        <img src={port.img} className='w-100 rounded-4' style={{height: '300px'}} alt="port" />
+                        <img src={port.img} className='w-100 rounded-4' alt="port" />
                       </div>
                     </div>
                 ))}

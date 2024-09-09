@@ -54,7 +54,7 @@ export default function About() {
       <section className="pb-5">
           <div className="main-title text-center py-4 mb-4 mx-auto wow fadeInDownBig" style={{width: '85%'}} data-wow-duration="1.5s" data-wow-delay="0.5s">
               <h2 className="fw-bold fs-1 mb-2">{isEng ? 'Our Journey' : 'رحلتنــا'}</h2>
-              <p className="mx-auto mb-0" style={{color: '#656565'}}>{isEng ? 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?' : 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?'}</p>
+              <p className="mx-auto mb-0" style={{color: '#656565'}}>{isEng ? 'Shaghaf is here to help you to achieve your dreams' : 'Lorem ipsum, dolor sit amet consectetur adipisicing elit. Deserunt, quaerat?'}</p>
           </div>
 
           <div className="container">
