@@ -4,12 +4,12 @@ import { langContext } from '../../componants/Context/store';
 import WOW from 'wowjs';
 import $ from 'jquery';
 
-import img1 from '../../images/Gallery/co (1).jpg';
-import img2 from '../../images/Gallery/co (2).jpg';
-import img5 from '../../images/Gallery/co (5).jpg';
-import img6 from '../../images/Gallery/co (6).jpg';
-import img7 from '../../images/Gallery/co (7).jpg';
-import img8 from '../../images/Gallery/co (8).jpg';
+// import img1 from '../../images/Gallery/co (1).jpg';
+// import img2 from '../../images/Gallery/co (2).jpg';
+// import img5 from '../../images/Gallery/co (5).jpg';
+// import img6 from '../../images/Gallery/co (6).jpg';
+// import img7 from '../../images/Gallery/co (7).jpg';
+// import img8 from '../../images/Gallery/co (8).jpg';
 import img9 from '../../images/Home/img3.jpg';
 import img10 from '../../images/Gallery/bed (2).jpg';
 import img12 from '../../images/Gallery/bed (3).jpg';
@@ -45,13 +45,6 @@ export default function Gallery() {
     let { isEng } = useContext(langContext);
 
     useEffect(() => {
-        $('.gallery').addClass('active');
-        return () => {
-            $('.gallery').removeClass('active');
-        }
-    }, [])
-
-    useEffect(() => {
         $('html , body').animate({ scrollTop: 0 }, 200);
     }, []);
     
@@ -60,12 +53,12 @@ export default function Gallery() {
     }, []);
 
     const galleryImgs = [
-        {img: img1, state: 'fadeInLeft'},
-        {img: img2, state: 'fadeInUp'},
-        {img: img5, state: 'fadeInLeft'},
-        {img: img6, state: 'fadeInUp'},
-        {img: img7, state: 'fadeInDown'},
-        {img: img8, state: 'fadeInRight'},
+        // {img: img1, state: 'fadeInLeft'},
+        // {img: img2, state: 'fadeInUp'},
+        // {img: img5, state: 'fadeInLeft'},
+        // {img: img6, state: 'fadeInUp'},
+        // {img: img7, state: 'fadeInDown'},
+        // {img: img8, state: 'fadeInRight'},
         {img: img9, state: 'fadeInLeft'},
         {img: img10, state: 'fadeInUp'},
         {img: img12, state: 'fadeInRight'},
@@ -106,9 +99,6 @@ export default function Gallery() {
                             <button className="nav-link active" id="pills-all-tab" data-bs-toggle="pill" data-bs-target="#pills-all" type="button" role="tab" aria-controls="pills-all" aria-selected="true">{isEng ? 'All' : 'الكل'}</button>
                         </li>
                         <li className="nav-item" role="presentation">
-                            <button className="nav-link" id="pills-co-tab" data-bs-toggle="pill" data-bs-target="#pills-co" type="button" role="tab" aria-controls="pills-co" aria-selected="true">{isEng ? 'Team' : 'الكل'}</button>
-                        </li>
-                        <li className="nav-item" role="presentation">
                             <button className="nav-link" id="pills-bedrooms-tab" data-bs-toggle="pill" data-bs-target="#pills-bedrooms" type="button" role="tab" aria-controls="pills-bedrooms" aria-selected="false">{isEng ? 'Bedrooms' : 'الصــور'}</button>
                         </li>
                         <li className="nav-item" role="presentation">
@@ -121,19 +111,7 @@ export default function Gallery() {
                             <div className="row gy-4 gx-0 gx-lg-5 gx-md-4 d-flex justify-content-center justify-content-lg-start align-items-center">
                                 {galleryImgs.map(({img, state, del}, i) => (
                                     <div key={i} className="col-lg-4 col-md-6 col-11">
-                                        <div className={`gallery-item rounded-4 wow`}>
-                                            <img src={img} className='w-100 rounded-4' loading='lazy' style={{height: '300px'}} alt="gallery" />
-                                        </div>
-                                    </div>
-                                ))}
-                            </div>
-                        </div>
-
-                        <div className="tab-pane fade" id="pills-co" role="tabpanel" aria-labelledby="pills-co-tab" tabIndex="0">
-                            <div className="row gy-4 gx-0 gx-lg-5 gx-md-4 d-flex justify-content-center justify-content-lg-start align-items-center">
-                                {galleryImgs.slice(0,6).map(({img, state, del}, i) => (
-                                    <div key={i} className="col-lg-4 col-md-6 col-11">
-                                        <div className={`gallery-item rounded-4 wow`}>
+                                        <div className={`gallery-item rounded-4 wow ${state}`}>
                                             <img src={img} className='w-100 rounded-4' loading='lazy' style={{height: '300px'}} alt="gallery" />
                                         </div>
                                     </div>
@@ -145,7 +123,7 @@ export default function Gallery() {
                             <div className="row gy-4 gx-0 gx-lg-5 gx-md-4 d-flex justify-content-center justify-content-lg-start align-items-center">
                                 {galleryImgs.slice(6,17).map(({img, state, del}, i) => (
                                     <div key={i} className="col-lg-4 col-md-6 col-11">
-                                        <div className={`gallery-item rounded-4 wow`}>
+                                        <div className={`gallery-item rounded-4 wow ${state}`}>
                                             <img src={img} className='w-100 rounded-4' loading='lazy' style={{height: '300px'}} alt="gallery" />
                                         </div>
                                     </div>
@@ -157,7 +135,7 @@ export default function Gallery() {
                             <div className="row gy-4 gx-0 gx-lg-5 gx-md-4 d-flex justify-content-center justify-content-lg-start align-items-center">
                                 {galleryImgs.slice(17, ).map(({img, state, del}, i) => (
                                     <div key={i} className="col-lg-4 col-md-6 col-11">
-                                        <div className={`gallery-item rounded-4 wow`}>
+                                        <div className={`gallery-item rounded-4 wow ${state}`}>
                                             <img src={img} className='w-100 rounded-4' loading='lazy' style={{height: '300px'}} alt="gallery" />
                                         </div>
                                     </div>

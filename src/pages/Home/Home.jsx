@@ -7,6 +7,7 @@ import imgTop2 from '../../images/Home/imgtop (2).jpg';
 import imgTop3 from '../../images/Home/imgtop (3).jpg';
 import imgTop4 from '../../images/Home/imgtop (4).jpg';
 import imgTop5 from '../../images/Home/imgtop (5).jpg';
+import imgTop16 from '../../images/Home/imgtop (6).jpg';
 import imgTop6 from '../../images/Gallery/living (10).jpg';
 import imgTop7 from '../../images/Home/img2.jpg';
 import imgTop8 from '../../images/Home/img3.jpg';
@@ -24,11 +25,9 @@ import $ from 'jquery';
 // import Location from '../../componants/Location/Location';
 
 
-
 export default function Home() {
 
   let { isEng } = useContext(langContext);
-
 
   useEffect(() => {
     $('.home').addClass('active');
@@ -165,10 +164,10 @@ export default function Home() {
               <img src={imgTop} class="d-block w-100" alt="product-img" loading='lazy' />
             </div>
             <div class="carousel-item" data-bs-interval="6000">
-              <img src={imgTop2} class="d-block w-100" alt="product-img" loading='lazy' />
+              <img src={imgTop16} class="d-block w-100" alt="product-img" loading='lazy' />
             </div>
             <div class="carousel-item" data-bs-interval="6000">
-              <img src={imgTop3} class="d-block w-100" alt="product-img" loading='lazy' />
+              <img src={imgTop2} class="d-block w-100" alt="product-img" loading='lazy' />
             </div>
             <div class="carousel-item" data-bs-interval="6000">
               <img src={imgTop4} class="d-block w-100" alt="product-img" loading='lazy' />

@@ -14,15 +14,7 @@ import service from '../../images/Home/img5 (2).jpg';
 
 export default function About() {
 
-
   let { isEng } = useContext(langContext);
-
-  useEffect(() => {
-    $('.about').addClass('active');
-    return () => {
-      $('.about').removeClass('active');
-    }
-  }, [])
 
   useEffect(() => {
     $('html , body').animate({ scrollTop: 0 }, 200);
@@ -31,8 +23,6 @@ export default function About() {
   useEffect(() => {
     new WOW.WOW().init();
   }, []);
-
-  // return ( <></> )
 
   return ( 
     <>

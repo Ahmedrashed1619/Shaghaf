@@ -11,21 +11,12 @@ export default function Contact() {
   let { isEng } = useContext(langContext);
 
   useEffect(() => {
-    $('.contact').addClass('active');
-    return () => {
-      $('.contact').removeClass('active');
-    }
-  }, [])
-
-  useEffect(() => {
     $('html , body').animate({ scrollTop: 0 }, 200);
   }, []);
 
   useEffect(() => {
     new WOW.WOW().init();
   }, []);
-
-  // return ( <></> )
 
   return (
     <>
