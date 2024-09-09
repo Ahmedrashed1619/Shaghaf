@@ -121,7 +121,7 @@ export default function Gallery() {
 
                         <div className="tab-pane fade" id="pills-bedrooms" role="tabpanel" aria-labelledby="pills-bedrooms-tab" tabIndex="0">
                             <div className="row gy-4 gx-0 gx-lg-5 gx-md-4 d-flex justify-content-center justify-content-lg-start align-items-center">
-                                {galleryImgs.slice(6,17).map(({img, state, del}, i) => (
+                                {galleryImgs.slice(0,11).map(({img, state, del}, i) => (
                                     <div key={i} className="col-lg-4 col-md-6 col-11">
                                         <div className={`gallery-item rounded-4 wow ${state}`}>
                                             <img src={img} className='w-100 rounded-4' loading='lazy' alt="gallery" />
@@ -133,7 +133,7 @@ export default function Gallery() {
 
                         <div className="tab-pane fade" id="pills-livingrooms" role="tabpanel" aria-labelledby="pills-livingrooms-tab" tabIndex="0">
                             <div className="row gy-4 gx-0 gx-lg-5 gx-md-4 d-flex justify-content-center justify-content-lg-start align-items-center">
-                                {galleryImgs.slice(17, ).map(({img, state, del}, i) => (
+                                {galleryImgs.slice(11, ).map(({img, state, del}, i) => (
                                     <div key={i} className="col-lg-4 col-md-6 col-11">
                                         <div className={`gallery-item rounded-4 wow ${state}`}>
                                             <img src={img} className='w-100 rounded-4' loading='lazy' alt="gallery" />
