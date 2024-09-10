@@ -39,6 +39,12 @@ export default function Footer() {
       nameEn: "Contact Us",
       nameAr: "تواصل معنـا",
     },
+    {
+      path: "terms-conditions",
+      class: "terms-conditions",
+      nameEn: "Terms & Conditions",
+      nameAr: "الشروط والأحكام",
+    },
   ];
 
   return (

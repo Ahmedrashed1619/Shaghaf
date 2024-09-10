@@ -37,7 +37,7 @@ import img36 from '../../images/Gallery/living (15).jpg';
 import img37 from '../../images/Gallery/living (16).jpg';
 
 import HeaderSection from '../../componants/Header-Section';
-import galleryImage from '../../images/Gallery/top4.jpg';
+import galleryImage from '../../images/Gallery/top5.jpg';
 
 
 export default function Gallery() {
@@ -89,7 +89,7 @@ export default function Gallery() {
     return (
         <>
             {/* top */}
-            <HeaderSection image={galleryImage} />
+            <HeaderSection image={galleryImage} position='center' />
             {/* Gallery */}
             <section className="py-5" dir={isEng ? 'ltr' : 'rtl'}>
                 <div className="container">

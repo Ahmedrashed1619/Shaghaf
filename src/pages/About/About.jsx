@@ -27,7 +27,7 @@ export default function About() {
   return ( 
     <>
       {/* top */}
-      <HeaderSection image={aboutImage} />
+      <HeaderSection image={aboutImage} position={'center'} />
 
       {/* about */}
       <section className="about-home" dir={isEng ? 'ltr' : 'rtl'}>

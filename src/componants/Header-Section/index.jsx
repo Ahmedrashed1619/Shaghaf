@@ -1,8 +1,8 @@
 import React from 'react'
 
-const HeaderSection = ({image}) => {
+const HeaderSection = ({image, position = 'center'}) => {
     return (
-        <section className='headerSection' style={{backgroundImage: `url(${image})`}}></section>
+        <section className='headerSection' style={{backgroundImage: `url(${image})`, backgroundPosition: position}}></section>
     )
 }
 

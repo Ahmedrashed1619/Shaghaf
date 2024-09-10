@@ -7,8 +7,7 @@ import img from '../../images/Notfound/notfound.jpg';
 
 
 
-export default function Terms() {
-
+export default function Notfound() {
 
   // let { isEng } = useContext(langContext);
 

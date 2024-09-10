@@ -7,6 +7,7 @@
     /* --secondColor: #a39b9b; */
     /* --secondColor: #6F6F6F; */
     --secondColor: #eee4e2;
+    --thirdColor: #4fc875;
     --mainSidebar: #8a9fbe;
     --white: #fff;
     --black: #000;
@@ -253,7 +254,7 @@ a:focus {
   align-items: center;
   border-radius: 50%;
   color: #155a9c;
-  background-color: #FFFFFF;
+  background-color: var(--white);
   opacity: 0.5;
   transition: all 0.5s;
 }
@@ -261,7 +262,7 @@ a:focus {
   width: 15px;
 }
 .navbar.nav-total .social-media a:hover, footer .social-media a:hover {
-  color: #FFFFFF;
+  color: var(--white);
   opacity: 1;
   margin-top: -1rem;
 }
@@ -360,7 +361,7 @@ footer .social-media a:hover {
   }
   
   .footer p:hover {
-    color: #fff;
+    color: var(--white);
   }
   
   .icons-footer a {
@@ -428,7 +429,7 @@ footer .social-media a:hover {
 
   .footer .copyright h6 {
     line-height: 1.5;
-    color: #FFFFFF;
+    color: var(--white);
     opacity: 0.75;
   }
   @media (width < 768px) {
@@ -667,7 +668,6 @@ footer .social-media a:hover {
     height: 70vh;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    background-position: center;
     background-size: cover;
   }
 
@@ -767,4 +767,46 @@ footer .social-media a:hover {
 
   textarea {
     resize: none;
+  }
+
+
+  /* terms & conditions page */
+
+  .accordion .accordion-item {
+    background-color: var(--white);
+    /* color: var(--thirdColor); */
+    border: none;
+    margin-bottom: 0.25rem;
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.1);
+  }
+  .accordion .accordion-item:last-child {
+    margin-bottom: 0;
+  }
+  .accordion .accordion-item .accordion-header .accordion-button {
+    color: var(--white);
+    background-color: var(--thirdColor);
+    font-weight: 700;
+    padding: 1rem;
+    font-size: 1.25rem;
+    transition: all 0.5s;
+  }
+  .accordion .accordion-item .accordion-header .accordion-button:focus {
+    box-shadow: none;
+  }
+  .accordion .accordion-item .accordion-header .accordion-button::after {
+    width: 1rem;
+    height: 1rem;
+    margin-inline: auto 0;
+    background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23ffffff'><path fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/></svg>") !important;
+    background-size: 1rem;
+  }
+  .accordion .accordion-item .accordion-header .accordion-button:not(.collapsed) {
+    background-color: var(--mainColor);
+  }
+  .accordion .accordion-item .accordion-body {
+    padding: 1.5rem;
+  }
+
+  .accordion .accordion-item .accordion-body ul li {
+    margin-bottom: 0.5rem;
   }

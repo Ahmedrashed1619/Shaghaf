@@ -7,6 +7,7 @@ import Home from './pages/Home/Home';
 import Gallery from './pages/Gallery/Gallery';
 import Contact from './pages/Contact/Contact';
 import Notfound from './pages/Notfound/Notfound';
+import Terms from './pages/Terms/Terms';
 
 
 export default function App() {
@@ -18,6 +19,7 @@ export default function App() {
         { path: 'about' , element: <About /> },
         { path: 'gallery' , element: <Gallery /> },
         { path: 'contact' , element: <Contact /> },
+        { path: 'terms-conditions' , element: <Terms /> },
         { path: '*' , element: <Notfound /> }
       ]}
     ])
