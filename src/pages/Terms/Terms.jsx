@@ -12,7 +12,9 @@ export default function Terms() {
     }, []);
 
     useEffect(() => {
-        new WOW.WOW().init();
+        new WOW.WOW({
+            live: false
+        }).init();
     }, []);
 
 
@@ -336,18 +338,18 @@ export default function Terms() {
             <div className="container">
                 <div className="row gx-0 gy-5 d-flex justify-content-center align-items-center mt-3">
                     <div className="col-12">
-                        <div class="accordion" id="accordionPanelsStayOpenExample">
+                        <div className="accordion" id="accordionPanelsStayOpenExample">
                             {
                                 accordionItems.map((item) => {
                                     return (
-                                        <div key={item.id} class="accordion-item">
-                                            <h2 class="accordion-header" id={`panelsStayOpen-heading${item.id}`}>
-                                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target={`#panelsStayOpen-collapse${item.id}`} aria-expanded="true" aria-controls={`panelsStayOpen-collapse${item.id}`}>
+                                        <div key={item.id} className="accordion-item">
+                                            <h2 className="accordion-header" id={`panelsStayOpen-heading${item.id}`}>
+                                                <button className="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target={`#panelsStayOpen-collapse${item.id}`} aria-expanded="true" aria-controls={`panelsStayOpen-collapse${item.id}`}>
                                                     {item.title}
                                                 </button>
                                             </h2>
-                                            <div id={`panelsStayOpen-collapse${item.id}`} class={`accordion-collapse collapse show`} aria-labelledby={`panelsStayOpen-heading${item.id}`}>
-                                                <div class="accordion-body">
+                                            <div id={`panelsStayOpen-collapse${item.id}`} className={`accordion-collapse collapse show`} aria-labelledby={`panelsStayOpen-heading${item.id}`}>
+                                                <div className="accordion-body">
                                                     <ul>
                                                         {
                                                             item.bodyList.map((item) => {

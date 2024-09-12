@@ -113,10 +113,7 @@ export default function Navbar() {
     >
       <div className="container">
         <NavLink to="home" className="navbar-brand">
-          <img
-            src={imgLogo}
-            alt="shaghaf logo"
-          />
+          <img src={imgLogo} alt="shaghaf logo" />
         </NavLink>
         <button
           className={`navbar-toggler ${isActive ? "convert" : ""}`}
@@ -145,20 +142,20 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
-          <div class="social-media">
+          <div className="social-media">
             <a
               href="https://instagram.com/shaghaf_al_ibdaa"
               target="_blank"
               rel="noopener noreferrer"
             >
-              <i class="fa-brands fa-instagram"></i>
+              <i className="fa-brands fa-instagram"></i>
             </a>
             <a
               href="https://wa.me/0586873870"
               target="_blank"
               rel="noopener noreferrer"
             >
-              <i class="fa-brands fa-whatsapp"></i>
+              <i className="fa-brands fa-whatsapp"></i>
             </a>
           </div>
           {/* <div className="d-flex justify-content-center align-items-center my-3 my-xl-0">

@@ -67,10 +67,7 @@ export default function Footer() {
             <div className="col-lg-5 col-11">
               <div className="logo-footer">
                 <div className="cont-imgFooter">
-                  <img
-                    src={imgLogo}
-                    alt="logo"
-                  />
+                  <img src={imgLogo} alt="logo" />
                 </div>
                 <p style={{ width: "90%" }}>
                   Passion for Creativity Carpentry Workshop is a workshop
@@ -139,7 +136,7 @@ export default function Footer() {
                       </div>
                       <div className="d-flex justify-content-start align-items-center mb-3">
                         <span className={`${isEng ? "me-3" : "ms-3"}`}>
-                          <i class="fa-solid fa-blender-phone"></i>
+                          <i className="fa-solid fa-blender-phone"></i>
                         </span>
                         <a
                           rel="noopener noreferrer"
@@ -192,27 +189,27 @@ export default function Footer() {
             }}
           ></div>
 
-          <div class="copyright row d-flex justify-content-center align-items-center gx-md-4 gx-0 gy-3 gy-md-4">
-            <div class="col-lg-8 col-md-7">
-              <h6 class="mb-md-0 mb-2">
+          <div className="copyright row d-flex justify-content-center align-items-center gx-md-4 gx-0 gy-3 gy-md-4">
+            <div className="col-lg-8 col-md-7">
+              <h6 className="mb-md-0 mb-2">
                 Copyright © 2024 <span>Shaghaf</span> All rights reserved.
               </h6>
             </div>
-            <div class="col-lg-4 col-md-5">
-              <div class="social-media">
+            <div className="col-lg-4 col-md-5">
+              <div className="social-media">
                 <a
                   href="https://instagram.com/shaghaf_al_ibdaa"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <i class="fa-brands fa-instagram"></i>
+                  <i className="fa-brands fa-instagram"></i>
                 </a>
                 <a
                   href="https://wa.me/0586873870"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <i class="fa-brands fa-whatsapp"></i>
+                  <i className="fa-brands fa-whatsapp"></i>
                 </a>
               </div>
             </div>

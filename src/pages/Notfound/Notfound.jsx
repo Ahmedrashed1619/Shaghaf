@@ -1,38 +1,36 @@
-import React, { useEffect } from 'react';
-// import { useContext } from 'react';
-// import { langContext } from '../../componants/Context/store';
-import WOW from 'wowjs';
-import $ from 'jquery';
-import img from '../../images/Notfound/notfound.jpg';
-
-
+import React, { useEffect } from "react";
+import WOW from "wowjs";
+import $ from "jquery";
+import img from "../../images/Notfound/notfound.jpg";
 
 export default function Notfound() {
 
-  // let { isEng } = useContext(langContext);
-
   useEffect(() => {
-    $('html , body').animate({ scrollTop: 0 }, 200);
+    $("html , body").animate({ scrollTop: 0 }, 200);
   }, []);
 
   useEffect(() => {
-    new WOW.WOW().init();
+    new WOW.WOW({
+      live: false,
+    }).init();
   }, []);
-
 
   return (
     <>
       {/* top */}
       <header className="mt-5 pt-lg-0 pt-5">
-          <div className="container d-flex justify-content-center align-items-center text-center">
-            <div className="w-75">
-              <img src={img} style={{width: '50%'}} className='wow fadeIn' data-wow-duration='1.5s' alt="notfound" />
-            </div>
+        <div className="container d-flex justify-content-center align-items-center text-center">
+          <div className="w-75">
+            <img
+              src={img}
+              style={{ width: "50%" }}
+              className="wow fadeIn"
+              data-wow-duration="1.5s"
+              alt="notfound"
+            />
           </div>
+        </div>
       </header>
     </>
-  )
+  );
 }
-
-
-
