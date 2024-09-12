@@ -69,8 +69,6 @@ export default function Footer() {
                 <div className="cont-imgFooter">
                   <img
                     src={imgLogo}
-                    className="mb-3 ms-5"
-                    style={{ width: "120px" }}
                     alt="logo"
                   />
                 </div>

@@ -1,7 +1,7 @@
 import React, { useEffect , useContext } from 'react';
 import { langContext } from '../../componants/Context/store';
-import 'owl.carousel/dist/assets/owl.carousel.css';
-import 'owl.carousel/dist/assets/owl.theme.default.css';
+// import 'owl.carousel/dist/assets/owl.carousel.css';
+// import 'owl.carousel/dist/assets/owl.theme.default.css';
 import WOW from 'wowjs';
 import $ from 'jquery';
 import HeaderSection from '../../componants/Header-Section';

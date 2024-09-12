@@ -127,6 +127,7 @@ a:focus {
 
 .navbar.nav-total .navbar-brand img {
   height: 80px;
+  width: 50px;
 }
 
 @media (width < 992px) {
@@ -348,6 +349,12 @@ footer .social-media a:hover {
     /* color: var(--mainColor); */
     color: var(--white);
     font-weight: 600;
+  }
+
+  .footer .cont-imgFooter img {
+    width: 120px;
+    margin-bottom: 1rem;
+    margin-inline-start: 3rem;
   }
   
   .footer p {
@@ -622,7 +629,7 @@ footer .social-media a:hover {
   }
 
   /* testimonials */
-  .img-location {
+  /* .img-location {
     height: 60vh;
     background-image: url(../src/images/Home/OJO4YQ0\ 1.jpg);
     background-repeat: no-repeat;
@@ -661,7 +668,7 @@ footer .social-media a:hover {
     height: 40px !important;
     border-radius: 50%;
     object-fit: fill;
-  }
+  } */
 
   /* About page */
   .headerSection {
