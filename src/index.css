@@ -628,48 +628,6 @@ footer .social-media a:hover {
     transform: scale(1.1);
   }
 
-  /* testimonials */
-  /* .img-location {
-    height: 60vh;
-    background-image: url(../src/images/Home/OJO4YQ0\ 1.jpg);
-    background-repeat: no-repeat;
-    background-position: center center;
-    background-size: cover;
-  }
-
-  .img-location .owl-carousel .slide {
-    box-shadow: var(--secondBoxShadow);
-  }
-
-  .img-location .owl-carousel .owl-stage-outer {
-    border-radius: 1rem !important;
-  }
-  
-  .img-location .owl-carousel .owl-dots {
-    margin-top: 1rem;
-    text-align: center;
-  }
-
-  .img-location .owl-carousel .owl-dots .owl-dot {
-    width: 0.75rem;
-    height: 0.75rem;
-    background-color: var(--mainColor);
-    margin-inline: 0.5rem;
-    border-radius: 50%;
-    opacity: 0.5;
-  }
-
-  .img-location .owl-carousel .owl-dots .owl-dot.active {
-    opacity: 1;
-  }
-
-  .img-location img {
-    width: 40px !important;
-    height: 40px !important;
-    border-radius: 50%;
-    object-fit: fill;
-  } */
-
   /* About page */
   .headerSection {
     height: 70vh;
@@ -681,6 +639,7 @@ footer .social-media a:hover {
   @media screen and (max-width: 500px) {
     .headerSection {
       height: 60vh;
+      background-attachment: local;
     }
   }
 
@@ -812,6 +771,12 @@ footer .social-media a:hover {
   }
   .accordion .accordion-item .accordion-body {
     padding: 1.5rem;
+  }
+
+  @media (width < 500px) {
+    .accordion .accordion-item .accordion-body {
+      padding-inline: 0;
+    }
   }
 
   .accordion .accordion-item .accordion-body ul li {
