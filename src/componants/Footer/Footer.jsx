@@ -142,9 +142,9 @@ export default function Footer() {
                           rel="noopener noreferrer"
                           target="_blank"
                           className="mb-0"
-                          href="tel:068815236"
+                          href="tel:067152204"
                         >
-                          {isEng ? " 068815236" : "4403 002 92 966+ "}
+                          {isEng ? " 067152204" : "4403 002 92 966+ "}
                         </a>
                       </div>
                       <div className="d-flex justify-content-start align-items-center mb-3">
