@@ -119,7 +119,8 @@ export default function Footer() {
                       <h4 className="mb-4">
                         {isEng ? "Contact us" : "تواصــل معنـــا"}
                       </h4>
-                      <div className="d-flex justify-content-start align-items-center mb-3">
+                      <div className="d-flex justify-content-start align-items-center mb-3 position-relative">
+                        <div class="tooltiptext first-item">الموقع الجغرافي</div>
                         <span className={`${isEng ? "me-3" : "ms-3"}`}>
                           <i className="fa-solid fa-location-dot"></i>
                         </span>
@@ -134,7 +135,36 @@ export default function Footer() {
                             : "مكتب الرياض: 8491 طريق انس بن مالك تقاطع طريق عثمان بن عفان النرجس - الرياض - المملكة العربية السعودية."}
                         </a>
                       </div>
-                      <div className="d-flex justify-content-start align-items-center mb-3">
+                      <div className="d-flex justify-content-start align-items-center mb-3 position-relative">
+                        <div class="tooltiptext">صندوق البريد</div>
+                        <span className={`${isEng ? "me-3" : "ms-3"}`}>
+                          <i class="fa-solid fa-people-carry-box"></i>
+                        </span>
+                        <div
+                          // rel="noopener noreferrer"
+                          // target="_blank"
+                          className="mb-0 text-white"
+                          // href="tel:067152204"
+                        >
+                          {isEng ? "6705" : "4403 002 92 966+ "}
+                        </div>
+                      </div>
+                      <div className="d-flex justify-content-start align-items-center mb-3 position-relative">
+                        <div class="tooltiptext">الفاكس</div>
+                        <span className={`${isEng ? "me-3" : "ms-3"}`}>
+                          <i class="fa-solid fa-fax"></i>
+                        </span>
+                        <div
+                          // rel="noopener noreferrer"
+                          // target="_blank"
+                          className="mb-0 text-white"
+                          // href="tel:067152204"
+                        >
+                          {isEng ? " 067152204" : "4403 002 92 966+ "}
+                        </div>
+                      </div>
+                      <div className="d-flex justify-content-start align-items-center mb-3 position-relative">
+                        <div class="tooltiptext">التليفون</div>
                         <span className={`${isEng ? "me-3" : "ms-3"}`}>
                           <i className="fa-solid fa-blender-phone"></i>
                         </span>
@@ -147,7 +177,8 @@ export default function Footer() {
                           {isEng ? " 067152204" : "4403 002 92 966+ "}
                         </a>
                       </div>
-                      <div className="d-flex justify-content-start align-items-center mb-3">
+                      <div className="d-flex justify-content-start align-items-center mb-3 position-relative">
+                        <div class="tooltiptext">الهاتف المتحرك</div>
                         <span className={`${isEng ? "me-3" : "ms-3"}`}>
                           <i className="fa-solid fa-phone"></i>
                         </span>
@@ -160,7 +191,8 @@ export default function Footer() {
                           {isEng ? " 0586873870" : "4403 002 92 966+ "}
                         </a>
                       </div>
-                      <div className="d-flex justify-content-start align-items-center mb-3">
+                      <div className="d-flex justify-content-start align-items-center mb-0 position-relative">
+                        <div class="tooltiptext">البريد الإلكتروني</div>
                         <span className={`${isEng ? "me-3" : "ms-3"}`}>
                           <i className="fa-solid fa-envelope"></i>
                         </span>

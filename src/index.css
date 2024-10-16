@@ -411,6 +411,53 @@ footer .social-media a:hover {
     /* color: var(--white); */
     color: var(--mainColor);
   }
+
+  .navigate .tooltiptext {
+    opacity: 0;
+    background-color: var(--mainColor);
+    color: var(--white);
+    text-align: center;
+    white-space: nowrap;
+    padding: 0.25rem;
+    border-radius: 6px;
+    position: absolute;
+    top: -110%;
+    z-index: 1;
+    transition: all 0.25s;
+  }
+  .navigate .tooltiptext.first-item {
+    top: -40%;
+  }
+  @media (width < 450px) {
+    .navigate .tooltiptext.first-item {
+      top: -25%;
+    }
+  }
+  @media (width < 400px) {
+    .navigate .tooltiptext.first-item {
+      top: -15%;
+    }
+  }
+  @media (width < 350px) {
+    .navigate .tooltiptext.first-item {
+      top: -5%;
+    }
+  }
+  @media (width < 500px) {
+    .navigate .tooltiptext {
+      font-size: 0.75rem;
+      /* top: -70%; */
+    }
+  }
+  @media (width < 360px) {
+    .navigate .tooltiptext {
+      font-size: 0.6rem;
+      /* top: -60%; */
+    }
+  }
+  .navigate .position-relative:hover .tooltiptext {
+    opacity: 1;
+  }
   
   .navigate span {
     width: 25px;
@@ -751,10 +798,25 @@ footer .social-media a:hover {
   .accordion .accordion-item .accordion-header .accordion-button {
     color: var(--white);
     background-color: var(--thirdColor);
-    font-weight: 700;
+    font-weight: 600;
     padding: 1rem;
     font-size: 1.25rem;
     transition: all 0.5s;
+  }
+  @media (width < 768px) {
+    .accordion .accordion-item .accordion-header .accordion-button {
+      font-size: 1rem;
+    }
+  }
+  @media (width < 576px) {
+    .accordion .accordion-item .accordion-header .accordion-button {
+      font-size: 0.85rem;
+    }
+  }
+  @media (width < 400) {
+    .accordion .accordion-item .accordion-header .accordion-button {
+      font-size: 0.7rem;
+    }
   }
   .accordion .accordion-item .accordion-header .accordion-button:focus {
     box-shadow: none;
